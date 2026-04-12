@@ -1,0 +1,256 @@
+{
+  "main": {
+    "id": "dae399b78270493d",
+    "type": "split",
+    "children": [
+      {
+        "id": "1270838f27d134f1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7b8607b4b02924d0",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "Sin título.base",
+                "viewName": "Tabla"
+              },
+              "icon": "lucide-table",
+              "title": "Sin título"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ef325f10cd88737e",
+    "type": "split",
+    "children": [
+      {
+        "id": "843e2e5442774c0c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ddf00bfab0216d8c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "7ca1b195052e4a3f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "a2e02f9c5b7d6bb4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "400e5bdc40ffca36",
+    "type": "split",
+    "children": [
+      {
+        "id": "4ea29862e0e0893e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7761e2b64e82ddd6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "vault/Dungeons and Dragons/DM/Charles/El Golpe del Dragón/Mapas/Capitulo 4/Torre Antigua.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de Torre Antigua"
+            }
+          },
+          {
+            "id": "79536072168e2ece",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "vault/Dungeons and Dragons/DM/Charles/El Golpe del Dragón/Mapas/Capitulo 4/Torre Antigua.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Torre Antigua"
+            }
+          },
+          {
+            "id": "e5fdcfa79cd975d1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "4124d660651d02bd",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "d4c1ffc0fd53f528",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "vault/Dungeons and Dragons/DM/Charles/El Golpe del Dragón/Mapas/Capitulo 4/Torre Antigua.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Torre Antigua"
+            }
+          },
+          {
+            "id": "c815fb0615e4db14",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "8df1619235a64349",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
+              "icon": "dices",
+              "title": "Dice Tray"
+            }
+          },
+          {
+            "id": "48d4ca853ff3541d",
+            "type": "leaf",
+            "state": {
+              "type": "initiative-tracker-view",
+              "state": {},
+              "icon": "initiative-tracker",
+              "title": "Initiative Tracker"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
+      "obsidian-leaflet-plugin:Open Leaflet Map": false,
+      "obsidian-git:Open Git source control": false,
+      "initiative-tracker:Initiative Tracker Encounter Builder": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "7b8607b4b02924d0",
+  "lastOpenFiles": [
+    "vault/Dungeons and Dragons/Partidas/Dragonheist/El Golpe del Dragón.md",
+    "vault/Dungeons and Dragons/Creando un Personaje/Puntos de Característica.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Subclases/Lich.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Ascensión de Lich.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Agarre de los Muertos Vivientes.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Transferencia de Vida (H).md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Iniciación de Lich.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Restauración Arcana.md",
+    "vault/Dungeons and Dragons/Glosario/Conjuros/Conjuros por Nivel/Nivel 9/Resurrección verdadera.md",
+    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Brujo/Magia de Pacto.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Ascensión a Caballero de la Muerte.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Subclases/Caballero de la Muerte.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Corcel Impío.md",
+    "vault/Dungeons and Dragons/Glosario/Conjuros/Conjuros por Nivel/Nivel 3/Corcel Fantasma.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Presencia Mortal.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Presagio de la Perdición.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Subclases/Hechicería Demoniaca (Hechicero).md",
+    "vault/Dungeons and Dragons/Glosario/Conjuros/Conjuros por Nivel/Nivel 1/Perdición.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Autoridad Aterradora.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Iniciado en el Camino del Caballero de la Muerte.md",
+    "vault/Dungeons and Dragons/Glosario/Conjuros/Conjuros por Nivel/Nivel 5/Contagio.md",
+    "vault/Dungeons and Dragons/Glosario/Conjuros/Conjuros por Nivel/Nivel 5/Consagrar.md",
+    "vault/Dungeons and Dragons/Glosario/Conjuros/Conjuros por Nivel/Nivel 4/Terreno alucinatorio.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Sirviente Demoniaco.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Conducto Abisal.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Aura Abisal.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Bestiario",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Subclases",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Clases",
+    "Sin título.base"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "mapMarkers": [
+    {
+      "id": "Yargul1",
+      "lastAccessed": 1775750429150,
+      "markers": [
+        {
+          "id": "ID_f848dacb1978",
+          "type": "default",
+          "loc": [
+            294,
+            151.125
+          ],
+          "layer": "%5B%5BYahargul%20Part%201.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            18.890625,
+            -36.75
+          ],
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_9acac8ea882b",
+          "type": "default",
+          "loc": [
+            311.154296875,
+            138.5
+          ],
+          "layer": "%5B%5BYahargul%20Part%201.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        }
+      ],
+      "overlays": [],
+      "shapes": [],
+      "files": [
+        "vault/Dungeons and Dragons/DM/Charles/Bloodborne/Mapas/Opcionales/4) Yahar’Gul la Aldea Invisible (Primera Visita).md"
+      ]
+    }
+  ],
+  "defaultMarker": {
+    "type": "default",
+    "iconName": "map-marker",
+    "color": "#dddddd",
+    "transform": {
+      "size": 6,
+      "x": 0,
+      "y": -2
+    }
+  },
+  "markerIcons": [],
+  "color": "#dddddd",
+  "lat": 39.983334,
+  "long": -82.98333,
+  "notePreview": false,
+  "layerMarkers": true,
+  "previousVersion": "6.0.5",
+  "version": {
+    "major": 6,
+    "minor": 0,
+    "patch": 5
+  },
+  "warnedAboutMapMarker": false,
+  "copyOnClick": false,
+  "displayMarkerTooltips": "hover",
+  "displayOverlayTooltips": true,
+  "configDirectory": null,
+  "mapViewEnabled": true,
+  "mapViewParameters": {},
+  "enableDraw": true,
+  "defaultUnitType": "imperial",
+  "defaultTile": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+  "defaultTileDark": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+  "defaultAttribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors &copy; <a href=\"https://carto.com/attributions\">CARTO</a>",
+  "defaultTileSubdomains": "a,b,c,d"
+}
