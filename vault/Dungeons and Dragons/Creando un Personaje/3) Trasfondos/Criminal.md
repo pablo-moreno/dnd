@@ -23,7 +23,7 @@ Hay muchos tipos de delincuentes, y dentro de un gremio de ladrones o una organi
 
 
 d8            Especialidad
-1               Chantajista
+1              Chantajista
 2              Ladrón
 3              Sicario
 4              Matón

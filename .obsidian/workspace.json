@@ -4,23 +4,38 @@
     "type": "split",
     "children": [
       {
-        "id": "1270838f27d134f1",
+        "id": "70d447495b9fba76",
         "type": "tabs",
         "children": [
           {
-            "id": "7b8607b4b02924d0",
+            "id": "f7229bf04341b8d1",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "Sin título.base",
-                "viewName": "Tabla"
+                "file": "vault/Dungeons and Dragons/DM/Charles/El Golpe del Dragón/Mapas/Capitulo 1/Almacén Zhent.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-table",
-              "title": "Sin título"
+              "icon": "lucide-file",
+              "title": "Almacén Zhent"
+            }
+          },
+          {
+            "id": "07b97dc1ddf1b10c",
+            "type": "leaf",
+            "state": {
+              "type": "atlas-vtt-dashboard",
+              "state": {},
+              "icon": "home",
+              "title": "Panel de Atlas"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -40,7 +55,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorador de archivos"
@@ -213,44 +230,57 @@
       "obsidian-leaflet-plugin:Open Leaflet Map": false,
       "obsidian-git:Open Git source control": false,
       "initiative-tracker:Initiative Tracker Encounter Builder": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "atlas-vtt:Mostrar imagen en la vista de jugadores": false,
+      "atlas-vtt:Abrir Atlas VTT": false
     }
   },
-  "active": "7b8607b4b02924d0",
+  "active": "07b97dc1ddf1b10c",
   "lastOpenFiles": [
+    "vault/Dungeons and Dragons/Creando un Personaje/2) Clases/Explorador/Señor De Las Bestias.md",
+    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/YawningPortal_Lvl1_26x25_Night_R2P_Gridless.jpg",
+    "atlas-vtt/collections/Default/maps/map-1798045509000-lfnhzj.json",
+    "atlas-vtt/assets/thumbnails/YawningPortal_Lvl1_26x25_Night_R2P_Gridless_1798045508977_klujr4-8a8d04f0.webp",
+    "atlas-vtt/assets/YawningPortal_Lvl1_26x25_Night_R2P_Gridless_1798045508977_klujr4.jpg",
+    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/Xanathar.jpg",
+    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/ScarletMarpenoth_Lvl1_25x25_R2P.jpg",
+    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/RooftopChase_05_Spring_120x30_Night_R2P.jpg",
+    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/PwoMhiV.jpeg",
+    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/RbWsNSJ.jpeg",
+    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/PalaceOfWaterdeep_Summer_Lvl1_150x100_Day_R2P.jpg",
+    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/Mausoleum_04_Spring_Crypt_Lvl0_14x16_R2P.jpg",
     "vault/Dungeons and Dragons/Partidas/Dragonheist/El Golpe del Dragón.md",
-    "vault/Dungeons and Dragons/Creando un Personaje/Puntos de Característica.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Subclases/Lich.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Ascensión de Lich.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Agarre de los Muertos Vivientes.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Transferencia de Vida (H).md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Iniciación de Lich.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Restauración Arcana.md",
-    "vault/Dungeons and Dragons/Glosario/Conjuros/Conjuros por Nivel/Nivel 9/Resurrección verdadera.md",
-    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Brujo/Magia de Pacto.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Ascensión a Caballero de la Muerte.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Subclases/Caballero de la Muerte.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Corcel Impío.md",
-    "vault/Dungeons and Dragons/Glosario/Conjuros/Conjuros por Nivel/Nivel 3/Corcel Fantasma.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Presencia Mortal.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Presagio de la Perdición.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Subclases/Hechicería Demoniaca (Hechicero).md",
-    "vault/Dungeons and Dragons/Glosario/Conjuros/Conjuros por Nivel/Nivel 1/Perdición.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Autoridad Aterradora.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Iniciado en el Camino del Caballero de la Muerte.md",
-    "vault/Dungeons and Dragons/Glosario/Conjuros/Conjuros por Nivel/Nivel 5/Contagio.md",
-    "vault/Dungeons and Dragons/Glosario/Conjuros/Conjuros por Nivel/Nivel 5/Consagrar.md",
-    "vault/Dungeons and Dragons/Glosario/Conjuros/Conjuros por Nivel/Nivel 4/Terreno alucinatorio.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Sirviente Demoniaco.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Conducto Abisal.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades/Aura Abisal.md",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Bestiario",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Habilidades",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options/Subclases",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Villanous Options",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana",
-    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Módulos Homebrew/Unearthed Arcana/Clases",
-    "Sin título.base"
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Tiendas/Tienda de Monturas y Vehículos.md",
+    "vault/Dungeons and Dragons/Glosario/Objetos/Monturas y Barcos/Monturas/Arreos, Guarniciones y Vehículos de Tiro/Armadura de Montura Exótica.md",
+    "vault/Dungeons and Dragons/DM/1) Recursos del DM/Tiendas/Tienda de Armas.md",
+    "vault/Dungeons and Dragons/Glosario/Mapas/Ciudades/Mapa de Waterdeep.md",
+    "atlas-vtt/assets/thumbnails",
+    "atlas-vtt/collections/Default/tokens/token-starter-occultist.json",
+    "atlas-vtt/collections/Default/tokens/token-starter-assassin.json",
+    "atlas-vtt/collections/Default/tokens/token-starter-knight.json",
+    "atlas-vtt/collections/Default/tokens/token-starter-wizard.json",
+    "atlas-vtt/collections/Default/tokens/token-starter-warlock.json",
+    "atlas-vtt/collections/Default/tokens/token-starter-rogue.json",
+    "atlas-vtt/collections/Default/tokens/token-starter-ranger.json",
+    "atlas-vtt/collections/Default/tokens/token-starter-paladin.json",
+    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Señor De Las Bestias/Compañero Animal.md",
+    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Señor De Las Bestias/Compañero Primigenio.md",
+    "vault/Dungeons and Dragons/Glosario/Bestiario/Invocaciones/Bestia de los Mares.md",
+    "vault/Dungeons and Dragons/Glosario/Bestiario/Invocaciones/Bestia de Tierra Firme.md",
+    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Señor De Las Bestias/Furia Bestial.md",
+    "vault/Dungeons and Dragons/Creando un Personaje/2) Clases/Explorador/Explorador.md",
+    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Raza/Resistencia Fornida.md",
+    "vault/Dungeons and Dragons/Creando un Personaje/1) Razas/Mediano/Mediano Fornido.md",
+    "vault/Dungeons and Dragons/Creando un Personaje/1) Razas/Mediano/Mediano Piesligeros.md",
+    "vault/Dungeons and Dragons/Creando un Personaje/1) Razas/Mediano/Mediano.md",
+    "vault/Dungeons and Dragons/Creando un Personaje/1) Razas/Gnomo/Gnomo.md",
+    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Raza/Visión en la Oscuridad.md",
+    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Lista de Conjuros de Explorador.md",
+    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Lanzamiento de Conjuros del Explorador.md",
+    "vault/Dungeons and Dragons/Glosario/Bestiario/Invocaciones/Bestia del Cielo.md",
+    "vault/Dungeons and Dragons/Glosario/Entorno/Dioses/Panteón Enano/Laduguer.md",
+    "vault/Dungeons and Dragons/Glosario/Entorno/Dioses/Panteón Enano/Marzhammor Duin.md",
+    "vault/Dungeons and Dragons/Glosario/Entorno/Dioses/Panteón Enano/Moradin.md",
+    "vault/Dungeons and Dragons/Glosario/Entorno/Dioses/Panteón Enano/Sharindlar.md"
   ]
 }

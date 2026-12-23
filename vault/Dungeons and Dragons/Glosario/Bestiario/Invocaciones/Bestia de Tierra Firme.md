@@ -43,7 +43,7 @@ característica o tirada de salvación que realice la bestia.
 
 ## Acciones
 
-**Maza a dos manos**
+**Golpe**
 Ataque con arma cuerpo a cuerpo: tu modificador de ataque de conjuros a
 impactar, alcance 5 pies, un objetivo. 
 Impacto: 1d8 + 2 + BC de daño cortante.

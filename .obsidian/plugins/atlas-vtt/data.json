@@ -1,0 +1,9 @@
+{
+  "onboarding": {
+    "completed": {
+      "welcome": true,
+      "dashboard": true,
+      "assets": true
+    }
+  }
+}

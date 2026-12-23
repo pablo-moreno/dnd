@@ -4,12 +4,12 @@ creation date: <% tp.file.creation_date() %>
 tags:
   - state/seedling
   - type/note
-aliases: 
-Clase: 
-Nivel: 
-Raza: 
-Trasfondo: 
-Xp: 
+aliases:
+Clase:
+Nivel:
+Raza:
+Trasfondo:
+Xp:
 Jugador:
 ---
 ## Estado

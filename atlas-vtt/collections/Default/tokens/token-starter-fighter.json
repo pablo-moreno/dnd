@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "name": "Fighter",
+    "imagePath": "atlas-vtt/assets/Fighter_1798044149511_4ljbye.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "id": "token-starter-fighter",
+    "createdAt": 1798044149525,
+    "modifiedAt": 1798044149525,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Fighter_1798044149511_4ljbye-fa887703.webp"
+  }
+}
