@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-ifrit",
+    "name": "Ifrit",
+    "imagePath": "atlas-vtt/assets/Ifrit_1798046716760_0lfk11.webp",
+    "collection": "Default",
+    "tags": [
+      "Elementals"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Ifrit_1798046716760_0lfk11-5737737f.webp"
+  }
+}

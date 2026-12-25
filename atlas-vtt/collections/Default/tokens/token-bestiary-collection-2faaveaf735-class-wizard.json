@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-class-wizard",
+    "name": "Wizard",
+    "imagePath": "atlas-vtt/assets/Wizard_1798046715753_dzedl5.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Wizard_1798046715753_dzedl5-c680ee34.webp"
+  }
+}

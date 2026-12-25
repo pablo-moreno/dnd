@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-hunting-dog",
+    "name": "Hunting Dog",
+    "imagePath": "atlas-vtt/assets/Hunting_Dog_1798046716741_9uj8g2.webp",
+    "collection": "Default",
+    "tags": [
+      "Beasts"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Hunting_Dog_1798046716741_9uj8g2-6e816cb2.webp"
+  }
+}

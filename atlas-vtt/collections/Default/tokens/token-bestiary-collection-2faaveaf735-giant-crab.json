@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-giant-crab",
+    "name": "Giant Crab",
+    "imagePath": "atlas-vtt/assets/Giant_Crab_1798046716528_deyofy.webp",
+    "collection": "Default",
+    "tags": [
+      "Beasts"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Giant_Crab_1798046716528_deyofy-0c72c8c6.webp"
+  }
+}

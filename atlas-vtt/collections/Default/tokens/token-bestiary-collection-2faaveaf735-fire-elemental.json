@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-fire-elemental",
+    "name": "Fire Elemental",
+    "imagePath": "atlas-vtt/assets/Fire_Elemental_1798046716263_u687mz.webp",
+    "collection": "Default",
+    "tags": [
+      "Elementals"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Fire_Elemental_1798046716263_u687mz-e4454a15.webp"
+  }
+}

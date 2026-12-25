@@ -11,7 +11,7 @@ Ver Manual Pg.20
 ## Mapa
 
 ```leaflet
-image: [[dxSlXSW.jpeg]]
+image: [[YawningPortal_Lvl1_26x25_Night_R2P_Gridless.jpg]]
 id: almacen_zhent
 defaultZoom: 6
 minZoom: 1

@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-triton",
+    "name": "Triton",
+    "imagePath": "atlas-vtt/assets/Triton_1798046717170_xf36qc.webp",
+    "collection": "Default",
+    "tags": [
+      "People"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Triton_1798046717170_xf36qc-8a7e553f.webp"
+  }
+}

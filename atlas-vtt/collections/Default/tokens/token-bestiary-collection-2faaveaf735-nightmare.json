@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-nightmare",
+    "name": "Nightmare",
+    "imagePath": "atlas-vtt/assets/Nightmare_1798046716949_ptiovi.webp",
+    "collection": "Default",
+    "tags": [
+      "Fiends"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Nightmare_1798046716949_ptiovi-aa62dfcf.webp"
+  }
+}

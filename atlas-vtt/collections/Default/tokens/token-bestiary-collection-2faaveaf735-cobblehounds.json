@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-cobblehounds",
+    "name": "Cobblehounds",
+    "imagePath": "atlas-vtt/assets/Cobblehounds_1798046716035_cl3frt.webp",
+    "collection": "Default",
+    "tags": [
+      "Constructs"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Cobblehounds_1798046716035_cl3frt-b34806db.webp"
+  }
+}

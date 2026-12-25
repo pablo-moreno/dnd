@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-dryad",
+    "name": "Dryad",
+    "imagePath": "atlas-vtt/assets/Dryad_1798046716162_nh77ow.webp",
+    "collection": "Default",
+    "tags": [
+      "Fey"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Dryad_1798046716162_nh77ow-51d9247c.webp"
+  }
+}

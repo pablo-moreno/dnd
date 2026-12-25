@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-harpy",
+    "name": "Harpy",
+    "imagePath": "atlas-vtt/assets/Harpy_1798046716712_mrqokp.webp",
+    "collection": "Default",
+    "tags": [
+      "Monsters"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Harpy_1798046716712_mrqokp-00158c9f.webp"
+  }
+}

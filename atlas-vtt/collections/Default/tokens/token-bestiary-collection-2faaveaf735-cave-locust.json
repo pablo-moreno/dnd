@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-cave-locust",
+    "name": "Cave Locust",
+    "imagePath": "atlas-vtt/assets/Cave_Locust_1798046716002_0wad7s.webp",
+    "collection": "Default",
+    "tags": [
+      "Vermin"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Cave_Locust_1798046716002_0wad7s-2dd612cd.webp"
+  }
+}

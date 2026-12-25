@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-great-white-shark",
+    "name": "Great White Shark",
+    "imagePath": "atlas-vtt/assets/Great_White_Shark_1798046716669_ik4hci.webp",
+    "collection": "Default",
+    "tags": [
+      "Beasts"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Great_White_Shark_1798046716669_ik4hci-c19541df.webp"
+  }
+}

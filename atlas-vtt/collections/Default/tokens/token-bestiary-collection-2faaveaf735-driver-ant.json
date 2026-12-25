@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-driver-ant",
+    "name": "Driver Ant",
+    "imagePath": "atlas-vtt/assets/Driver_Ant_1798046716153_iutlcs.webp",
+    "collection": "Default",
+    "tags": [
+      "Vermin"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Driver_Ant_1798046716153_iutlcs-e8a90bfa.webp"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-halfling",
+    "name": "Halfling",
+    "imagePath": "atlas-vtt/assets/Halfling_1798046716706_hu5eix.webp",
+    "collection": "Default",
+    "tags": [
+      "People"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Halfling_1798046716706_hu5eix-d62378bf.webp"
+  }
+}

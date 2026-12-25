@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-troll",
+    "name": "Troll",
+    "imagePath": "atlas-vtt/assets/Troll_1798046717181_dqmh9l.webp",
+    "collection": "Default",
+    "tags": [
+      "Giants"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Troll_1798046717181_dqmh9l-21eedaf6.webp"
+  }
+}

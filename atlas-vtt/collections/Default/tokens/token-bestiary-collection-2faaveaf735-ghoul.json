@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-ghoul",
+    "name": "Ghoul",
+    "imagePath": "atlas-vtt/assets/Ghoul_1798046716468_ystsbo.webp",
+    "collection": "Default",
+    "tags": [
+      "Undead"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Ghoul_1798046716468_ystsbo-aa9ac1cc.webp"
+  }
+}

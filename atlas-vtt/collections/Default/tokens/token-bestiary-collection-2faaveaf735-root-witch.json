@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-root-witch",
+    "name": "Root Witch",
+    "imagePath": "atlas-vtt/assets/Root_Witch_1798046717059_94n4tp.webp",
+    "collection": "Default",
+    "tags": [
+      "Plants"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Root_Witch_1798046717059_94n4tp-76688de7.webp"
+  }
+}

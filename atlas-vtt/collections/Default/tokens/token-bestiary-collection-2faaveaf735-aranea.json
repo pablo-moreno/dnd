@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-aranea",
+    "name": "Aranea",
+    "imagePath": "atlas-vtt/assets/Aranea_1798046715790_wo3bv5.webp",
+    "collection": "Default",
+    "tags": [
+      "Monsters"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Aranea_1798046715790_wo3bv5-1f569f46.webp"
+  }
+}

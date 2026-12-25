@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-centaur",
+    "name": "Centaur",
+    "imagePath": "atlas-vtt/assets/Centaur_1798046716017_gqxesp.webp",
+    "collection": "Default",
+    "tags": [
+      "Fey"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Centaur_1798046716017_gqxesp-02a9f60b.webp"
+  }
+}

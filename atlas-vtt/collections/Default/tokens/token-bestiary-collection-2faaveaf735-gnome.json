@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-gnome",
+    "name": "Gnome",
+    "imagePath": "atlas-vtt/assets/Gnome_1798046716629_oaorwn.webp",
+    "collection": "Default",
+    "tags": [
+      "People"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Gnome_1798046716629_oaorwn-411377e6.webp"
+  }
+}

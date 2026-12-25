@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-ghost",
+    "name": "Ghost",
+    "imagePath": "atlas-vtt/assets/Ghost_1798046716461_2ubf5k.webp",
+    "collection": "Default",
+    "tags": [
+      "Undead"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Ghost_1798046716461_2ubf5k-0493ab10.webp"
+  }
+}

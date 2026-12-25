@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-gelatinous-ooze",
+    "name": "Gelatinous Ooze",
+    "imagePath": "atlas-vtt/assets/Gelatinous_Ooze_1798046716447_sm6cqr.webp",
+    "collection": "Default",
+    "tags": [
+      "Oozes"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Gelatinous_Ooze_1798046716447_sm6cqr-f6ea109b.webp"
+  }
+}

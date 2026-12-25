@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-class-knight",
+    "name": "Knight",
+    "imagePath": "atlas-vtt/assets/Knight_1798046715647_6i06sg.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Knight_1798046715647_6i06sg-00a2f347.webp"
+  }
+}

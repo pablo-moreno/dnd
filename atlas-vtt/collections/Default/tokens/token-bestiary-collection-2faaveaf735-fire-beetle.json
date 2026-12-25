@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-fire-beetle",
+    "name": "Fire Beetle",
+    "imagePath": "atlas-vtt/assets/Fire_Beetle_1798046716256_o26jff.webp",
+    "collection": "Default",
+    "tags": [
+      "Vermin"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Fire_Beetle_1798046716256_o26jff-c4493171.webp"
+  }
+}

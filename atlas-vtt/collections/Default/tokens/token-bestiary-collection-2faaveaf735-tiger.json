@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-tiger",
+    "name": "Tiger",
+    "imagePath": "atlas-vtt/assets/Tiger_1798046717153_90u4t4.webp",
+    "collection": "Default",
+    "tags": [
+      "Beasts"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Tiger_1798046717153_90u4t4-f900416c.webp"
+  }
+}

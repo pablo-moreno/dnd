@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-kobold",
+    "name": "Kobold",
+    "imagePath": "atlas-vtt/assets/Kobold_1798046716796_ycxn6v.webp",
+    "collection": "Default",
+    "tags": [
+      "Goblinkin"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Kobold_1798046716796_ycxn6v-26b77e20.webp"
+  }
+}

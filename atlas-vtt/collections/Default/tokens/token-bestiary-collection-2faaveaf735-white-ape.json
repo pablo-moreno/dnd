@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-white-ape",
+    "name": "White Ape",
+    "imagePath": "atlas-vtt/assets/White_Ape_1798046717257_1javth.webp",
+    "collection": "Default",
+    "tags": [
+      "Beasts"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/White_Ape_1798046717257_1javth-e33c23cc.webp"
+  }
+}

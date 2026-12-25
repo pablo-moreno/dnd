@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-false-dragon",
+    "name": "False Dragon",
+    "imagePath": "atlas-vtt/assets/False_Dragon_1798046716248_5zlr8r.webp",
+    "collection": "Default",
+    "tags": [
+      "Dragons"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/False_Dragon_1798046716248_5zlr8r-1da21599.webp"
+  }
+}

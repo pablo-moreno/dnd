@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-viper",
+    "name": "Viper",
+    "imagePath": "atlas-vtt/assets/Viper_1798046717215_0q5zw2.webp",
+    "collection": "Default",
+    "tags": [
+      "Beasts"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Viper_1798046717215_0q5zw2-b8ad186f.webp"
+  }
+}

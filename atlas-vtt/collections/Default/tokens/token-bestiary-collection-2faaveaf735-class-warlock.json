@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-class-warlock",
+    "name": "Warlock",
+    "imagePath": "atlas-vtt/assets/Warlock_1798046715742_spmakc.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Warlock_1798046715742_spmakc-fdcd567d.webp"
+  }
+}

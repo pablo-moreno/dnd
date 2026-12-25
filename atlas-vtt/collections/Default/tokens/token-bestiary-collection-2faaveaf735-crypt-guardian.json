@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-crypt-guardian",
+    "name": "Crypt Guardian",
+    "imagePath": "atlas-vtt/assets/Crypt_Guardian_1798046716083_e5c9bz.webp",
+    "collection": "Default",
+    "tags": [
+      "Undead"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Crypt_Guardian_1798046716083_e5c9bz-b3353a8c.webp"
+  }
+}

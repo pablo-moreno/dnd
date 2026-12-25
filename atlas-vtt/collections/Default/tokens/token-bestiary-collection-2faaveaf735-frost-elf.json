@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-frost-elf",
+    "name": "Frost Elf",
+    "imagePath": "atlas-vtt/assets/Frost_Elf_1798046716415_kij2bc.webp",
+    "collection": "Default",
+    "tags": [
+      "People"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Frost_Elf_1798046716415_kij2bc-1ca87e12.webp"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-gnoll",
+    "name": "Gnoll",
+    "imagePath": "atlas-vtt/assets/Gnoll_1798046716618_s04qst.webp",
+    "collection": "Default",
+    "tags": [
+      "Goblinkin"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Gnoll_1798046716618_s04qst-7cc1ec2d.webp"
+  }
+}

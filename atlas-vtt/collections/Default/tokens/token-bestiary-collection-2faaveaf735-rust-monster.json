@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-rust-monster",
+    "name": "Rust Monster",
+    "imagePath": "atlas-vtt/assets/Rust_Monster_1798046717066_3375r7.webp",
+    "collection": "Default",
+    "tags": [
+      "Monsters"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Rust_Monster_1798046717066_3375r7-dd344a54.webp"
+  }
+}

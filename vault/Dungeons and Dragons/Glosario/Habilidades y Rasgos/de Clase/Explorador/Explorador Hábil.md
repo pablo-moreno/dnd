@@ -12,7 +12,7 @@ Rasgo de explorador de nivel 1 que sustituye al rasgo [[Explorador de lo Natural
 
 Eres un explorador y un superviviente sin par, tanto en la naturaleza como en el trato con otros
 durante tus viajes. Obtienes el beneficio de Sagacidad descrito debajo. 
-Además, en los niveles 6 y 10 de esta clase, consigues l[[Errante]] e [[Incansable]] respectivamente.
+Además, en los niveles 6 y 10 de esta clase, consigues [[Errante]] e [[Incansable]] respectivamente.
 
 *Sagacidad*
 Escoge una de tus competencias en habilidades. Tu bonificador por competencia se duplica para

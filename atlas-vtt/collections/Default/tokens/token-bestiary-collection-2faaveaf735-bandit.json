@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-bandit",
+    "name": "Bandit",
+    "imagePath": "atlas-vtt/assets/Bandit_1798046715806_musx50.webp",
+    "collection": "Default",
+    "tags": [
+      "People"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Bandit_1798046715806_musx50-f896ed7a.webp"
+  }
+}

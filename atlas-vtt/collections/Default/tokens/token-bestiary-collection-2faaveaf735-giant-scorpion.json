@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-giant-scorpion",
+    "name": "Giant Scorpion",
+    "imagePath": "atlas-vtt/assets/Giant_Scorpion_1798046716611_o56dc9.webp",
+    "collection": "Default",
+    "tags": [
+      "Vermin"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Giant_Scorpion_1798046716611_o56dc9-9e84105c.webp"
+  }
+}

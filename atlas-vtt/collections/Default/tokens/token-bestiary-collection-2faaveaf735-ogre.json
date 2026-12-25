@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-ogre",
+    "name": "Ogre",
+    "imagePath": "atlas-vtt/assets/Ogre_1798046716962_6b79kw.webp",
+    "collection": "Default",
+    "tags": [
+      "Giants"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Ogre_1798046716962_6b79kw-e71ca79f.webp"
+  }
+}

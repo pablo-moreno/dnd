@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-chimera",
+    "name": "Chimera",
+    "imagePath": "atlas-vtt/assets/Chimera_1798046716027_gve4g4.webp",
+    "collection": "Default",
+    "tags": [
+      "Monsters"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Chimera_1798046716027_gve4g4-2ae43cb2.webp"
+  }
+}

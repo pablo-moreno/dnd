@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-night-hag",
+    "name": "Night Hag",
+    "imagePath": "atlas-vtt/assets/Night_Hag_1798046716942_rwypnd.webp",
+    "collection": "Default",
+    "tags": [
+      "Fey"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Night_Hag_1798046716942_rwypnd-2798db69.webp"
+  }
+}

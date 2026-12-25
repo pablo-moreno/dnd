@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-frost-giant",
+    "name": "Frost Giant",
+    "imagePath": "atlas-vtt/assets/Frost_Giant_1798046716429_f6cmst.webp",
+    "collection": "Default",
+    "tags": [
+      "Giants"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Frost_Giant_1798046716429_f6cmst-e670ee29.webp"
+  }
+}

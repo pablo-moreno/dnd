@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-bugbear",
+    "name": "Bugbear",
+    "imagePath": "atlas-vtt/assets/Bugbear_1798046715961_kdvynh.webp",
+    "collection": "Default",
+    "tags": [
+      "Goblinkin"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Bugbear_1798046715961_kdvynh-436ac688.webp"
+  }
+}

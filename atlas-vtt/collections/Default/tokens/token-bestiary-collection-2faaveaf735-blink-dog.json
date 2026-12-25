@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-blink-dog",
+    "name": "Blink Dog",
+    "imagePath": "atlas-vtt/assets/Blink_Dog_1798046715891_16nugf.webp",
+    "collection": "Default",
+    "tags": [
+      "Fey"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Blink_Dog_1798046715891_16nugf-f01bae86.webp"
+  }
+}

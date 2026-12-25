@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-mind-lasher",
+    "name": "Mind Lasher",
+    "imagePath": "atlas-vtt/assets/Mind_Lasher_1798046716898_c8wa2n.webp",
+    "collection": "Default",
+    "tags": [
+      "Aberrations"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Mind_Lasher_1798046716898_c8wa2n-6fd40cb3.webp"
+  }
+}

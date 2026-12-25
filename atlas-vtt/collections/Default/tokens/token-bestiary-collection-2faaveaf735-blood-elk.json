@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-blood-elk",
+    "name": "Blood Elk",
+    "imagePath": "atlas-vtt/assets/Blood_Elk_1798046715899_aechwm.webp",
+    "collection": "Default",
+    "tags": [
+      "Monsters"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Blood_Elk_1798046715899_aechwm-8fa1dde2.webp"
+  }
+}

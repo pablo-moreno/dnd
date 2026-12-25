@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-deep-one",
+    "name": "Deep One",
+    "imagePath": "atlas-vtt/assets/Deep_One_1798046716104_7kb0jy.webp",
+    "collection": "Default",
+    "tags": [
+      "Aberrations"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Deep_One_1798046716104_7kb0jy-56d08344.webp"
+  }
+}

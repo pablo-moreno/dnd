@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-blue-dragon",
+    "name": "Blue Dragon",
+    "imagePath": "atlas-vtt/assets/Blue_Dragon_1798046715913_wgento.webp",
+    "collection": "Default",
+    "tags": [
+      "Dragons"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Blue_Dragon_1798046715913_wgento-adf471af.webp"
+  }
+}

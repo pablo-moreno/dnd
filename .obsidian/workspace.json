@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "vault/Dungeons and Dragons/DM/Charles/El Golpe del Dragón/Mapas/Capitulo 1/Almacén Zhent.md",
+                "file": "vault/Dungeons and Dragons/Partidas/1) Personajes/Charles/Sha-Kirah.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,21 +21,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Almacén Zhent"
-            }
-          },
-          {
-            "id": "07b97dc1ddf1b10c",
-            "type": "leaf",
-            "state": {
-              "type": "atlas-vtt-dashboard",
-              "state": {},
-              "icon": "home",
-              "title": "Panel de Atlas"
+              "title": "Sha-Kirah"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -230,57 +219,56 @@
       "obsidian-leaflet-plugin:Open Leaflet Map": false,
       "obsidian-git:Open Git source control": false,
       "initiative-tracker:Initiative Tracker Encounter Builder": false,
-      "templater-obsidian:Templater": false,
-      "atlas-vtt:Mostrar imagen en la vista de jugadores": false,
-      "atlas-vtt:Abrir Atlas VTT": false
+      "templater-obsidian:Templater": false
     }
   },
-  "active": "07b97dc1ddf1b10c",
+  "active": "ddf00bfab0216d8c",
   "lastOpenFiles": [
-    "vault/Dungeons and Dragons/Creando un Personaje/2) Clases/Explorador/Señor De Las Bestias.md",
+    "vault/Dungeons and Dragons/Partidas/1) Personajes/Charles/Ziraj.md",
+    "vault/Dungeons and Dragons/Partidas/1) Personajes/Charles/Sha-Kirah.md",
+    "vault/Dungeons and Dragons/Partidas/1) Personajes/Charles/Guts.md",
+    "vault/Dungeons and Dragons/Glosario/Objetos/Objetos Comunes/Saco de dormir.md",
+    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Explorador Hábil.md",
+    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Incansable.md",
+    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Errante.md",
+    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Oponente Predilecto.md",
+    "vault/Dungeons and Dragons/DM/Charles/El Golpe del Dragón/Mapas/Capitulo 1/Escondite del Gremio.md",
+    "vault/Dungeons and Dragons/DM/Charles/El Golpe del Dragón/Mapas/Capitulo 1/Almacén Zhent.md",
+    "vault/Dungeons and Dragons/DM/Charles/El Golpe del Dragón/Mapas/Capitulo 1/El Portal Bostezante.md",
+    "vault/Dungeons and Dragons/Glosario/Bestiario/Criaturas/Estirge.md",
+    "vault/Dungeons and Dragons/DM/Charles/El Golpe del Dragón/Bestiario/Pnj/Durnan.md",
+    "vault/Dungeons and Dragons/Glosario/Bestiario/Criaturas/Troll.md",
     "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/YawningPortal_Lvl1_26x25_Night_R2P_Gridless.jpg",
-    "atlas-vtt/collections/Default/maps/map-1798045509000-lfnhzj.json",
-    "atlas-vtt/assets/thumbnails/YawningPortal_Lvl1_26x25_Night_R2P_Gridless_1798045508977_klujr4-8a8d04f0.webp",
-    "atlas-vtt/assets/YawningPortal_Lvl1_26x25_Night_R2P_Gridless_1798045508977_klujr4.jpg",
-    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/Xanathar.jpg",
-    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/ScarletMarpenoth_Lvl1_25x25_R2P.jpg",
-    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/RooftopChase_05_Spring_120x30_Night_R2P.jpg",
-    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/PwoMhiV.jpeg",
-    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/RbWsNSJ.jpeg",
-    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/PalaceOfWaterdeep_Summer_Lvl1_150x100_Day_R2P.jpg",
-    "vault/⚙️ Meta/assets/Mapas/Dragonheist/Mapas de la Campaña/Mausoleum_04_Spring_Crypt_Lvl0_14x16_R2P.jpg",
+    "atlas-vtt/collections/Default/scenes/YawningPortal Lvl1 26x25 Night R2P Gridless.atlasmap",
+    "atlas-vtt/assets/thumbnails/Zombie_1798046717348_21rvy2-9e29699d.webp",
+    "atlas-vtt/assets/thumbnails/Wyvern_1798046717335_ewadxm-d7f5533e.webp",
+    "atlas-vtt/assets/thumbnails/Wood_Troll_1798046717327_xkkak3-6a2c78d2.webp",
+    "atlas-vtt/assets/thumbnails/Wolf_1798046717320_ndr867-5d6cb6fa.webp",
+    "atlas-vtt/assets/thumbnails/Will_o_Wisp_1798046717314_m05k10-1a9e6bd8.webp",
+    "atlas-vtt/assets/thumbnails/Wight_1798046717276_zrsnm3-47ecf8e5.webp",
+    "atlas-vtt/assets/thumbnails/White_Dragon_1798046717265_y9vg0z-c5cedfab.webp",
+    "atlas-vtt/assets/thumbnails/White_Ape_1798046717257_1javth-e33c23cc.webp",
+    "atlas-vtt/assets/thumbnails/Werewolf_1798046717250_qghul3-cd561b3c.webp",
+    "atlas-vtt/collections/Default/notes/note-1798046718911-6sezjd.json",
+    "atlas-vtt/collections/Default/notes/Starter token credits.md",
+    "atlas-vtt/collections/Default/tokens/token-bestiary-collection-2faaveaf735-zombie.json",
+    "atlas-vtt/collections/Default/tokens/token-bestiary-collection-2faaveaf735-wyvern.json",
+    "atlas-vtt/collections/Default/tokens/token-bestiary-collection-2faaveaf735-wood-troll.json",
+    "atlas-vtt/collections/Default/tokens/token-bestiary-collection-2faaveaf735-wolf.json",
+    "atlas-vtt/collections/Default/tokens/token-bestiary-collection-2faaveaf735-will-o-wisp.json",
+    "atlas-vtt/collections/Default/tokens/token-bestiary-collection-2faaveaf735-wight.json",
+    "atlas-vtt/collections/Default/tokens/token-bestiary-collection-2faaveaf735-white-dragon.json",
+    "atlas-vtt/collections/Default/tokens/token-bestiary-collection-2faaveaf735-white-ape.json",
+    "vault/Dungeons and Dragons/Glosario/Bestiario/Criaturas/Sirénido.md",
+    "vault/Dungeons and Dragons/Glosario/Bestiario/Criaturas/Troglodita.md",
+    "vault/Dungeons and Dragons/Glosario/Bestiario/Criaturas/Tumulario.md",
+    "vault/Dungeons and Dragons/Creando un Personaje/2) Clases/Explorador/Señor De Las Bestias.md",
     "vault/Dungeons and Dragons/Partidas/Dragonheist/El Golpe del Dragón.md",
     "vault/Dungeons and Dragons/DM/1) Recursos del DM/Tiendas/Tienda de Monturas y Vehículos.md",
     "vault/Dungeons and Dragons/Glosario/Objetos/Monturas y Barcos/Monturas/Arreos, Guarniciones y Vehículos de Tiro/Armadura de Montura Exótica.md",
     "vault/Dungeons and Dragons/DM/1) Recursos del DM/Tiendas/Tienda de Armas.md",
     "vault/Dungeons and Dragons/Glosario/Mapas/Ciudades/Mapa de Waterdeep.md",
-    "atlas-vtt/assets/thumbnails",
-    "atlas-vtt/collections/Default/tokens/token-starter-occultist.json",
-    "atlas-vtt/collections/Default/tokens/token-starter-assassin.json",
-    "atlas-vtt/collections/Default/tokens/token-starter-knight.json",
-    "atlas-vtt/collections/Default/tokens/token-starter-wizard.json",
-    "atlas-vtt/collections/Default/tokens/token-starter-warlock.json",
-    "atlas-vtt/collections/Default/tokens/token-starter-rogue.json",
-    "atlas-vtt/collections/Default/tokens/token-starter-ranger.json",
-    "atlas-vtt/collections/Default/tokens/token-starter-paladin.json",
     "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Señor De Las Bestias/Compañero Animal.md",
-    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Señor De Las Bestias/Compañero Primigenio.md",
-    "vault/Dungeons and Dragons/Glosario/Bestiario/Invocaciones/Bestia de los Mares.md",
-    "vault/Dungeons and Dragons/Glosario/Bestiario/Invocaciones/Bestia de Tierra Firme.md",
-    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Señor De Las Bestias/Furia Bestial.md",
-    "vault/Dungeons and Dragons/Creando un Personaje/2) Clases/Explorador/Explorador.md",
-    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Raza/Resistencia Fornida.md",
-    "vault/Dungeons and Dragons/Creando un Personaje/1) Razas/Mediano/Mediano Fornido.md",
-    "vault/Dungeons and Dragons/Creando un Personaje/1) Razas/Mediano/Mediano Piesligeros.md",
-    "vault/Dungeons and Dragons/Creando un Personaje/1) Razas/Mediano/Mediano.md",
-    "vault/Dungeons and Dragons/Creando un Personaje/1) Razas/Gnomo/Gnomo.md",
-    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Raza/Visión en la Oscuridad.md",
-    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Lista de Conjuros de Explorador.md",
-    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Lanzamiento de Conjuros del Explorador.md",
-    "vault/Dungeons and Dragons/Glosario/Bestiario/Invocaciones/Bestia del Cielo.md",
-    "vault/Dungeons and Dragons/Glosario/Entorno/Dioses/Panteón Enano/Laduguer.md",
-    "vault/Dungeons and Dragons/Glosario/Entorno/Dioses/Panteón Enano/Marzhammor Duin.md",
-    "vault/Dungeons and Dragons/Glosario/Entorno/Dioses/Panteón Enano/Moradin.md",
-    "vault/Dungeons and Dragons/Glosario/Entorno/Dioses/Panteón Enano/Sharindlar.md"
+    "vault/Dungeons and Dragons/Glosario/Habilidades y Rasgos/de Clase/Explorador/Señor De Las Bestias/Compañero Primigenio.md"
   ]
 }

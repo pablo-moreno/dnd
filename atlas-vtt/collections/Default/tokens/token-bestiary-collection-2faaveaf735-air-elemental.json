@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-air-elemental",
+    "name": "Air Elemental",
+    "imagePath": "atlas-vtt/assets/Air_Elemental_1798046715781_bu50jn.webp",
+    "collection": "Default",
+    "tags": [
+      "Elementals"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Air_Elemental_1798046715781_bu50jn-8c7547fa.webp"
+  }
+}

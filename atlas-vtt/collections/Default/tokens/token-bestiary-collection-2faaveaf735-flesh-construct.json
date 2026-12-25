@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-flesh-construct",
+    "name": "Flesh Construct",
+    "imagePath": "atlas-vtt/assets/Flesh_Construct_1798046716395_fbt9yi.webp",
+    "collection": "Default",
+    "tags": [
+      "Constructs"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Flesh_Construct_1798046716395_fbt9yi-7c6c7f91.webp"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-treant",
+    "name": "Treant",
+    "imagePath": "atlas-vtt/assets/Treant_1798046717165_r2v3en.webp",
+    "collection": "Default",
+    "tags": [
+      "Plants"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Treant_1798046717165_r2v3en-d5ee0404.webp"
+  }
+}

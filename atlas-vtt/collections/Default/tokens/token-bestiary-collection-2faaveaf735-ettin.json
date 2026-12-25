@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-ettin",
+    "name": "Ettin",
+    "imagePath": "atlas-vtt/assets/Ettin_1798046716228_bj837x.webp",
+    "collection": "Default",
+    "tags": [
+      "Giants"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Ettin_1798046716228_bj837x-a41c6633.webp"
+  }
+}

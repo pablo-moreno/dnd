@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-giant-crocodile",
+    "name": "Giant Crocodile",
+    "imagePath": "atlas-vtt/assets/Giant_Crocodile_1798046716570_z124g0.webp",
+    "collection": "Default",
+    "tags": [
+      "Beasts"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Giant_Crocodile_1798046716570_z124g0-4241c683.webp"
+  }
+}

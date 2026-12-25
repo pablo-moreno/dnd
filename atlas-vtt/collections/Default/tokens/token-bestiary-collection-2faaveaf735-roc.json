@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "id": "token-bestiary-collection-2faaveaf735-roc",
+    "name": "Roc",
+    "imagePath": "atlas-vtt/assets/Roc_1798046717041_7jfk1o.webp",
+    "collection": "Default",
+    "tags": [
+      "Monsters"
+    ],
+    "showRing": true,
+    "type": "token",
+    "createdAt": 1798046717356,
+    "modifiedAt": 1798046717356,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Roc_1798046717041_7jfk1o-4d305dc1.webp"
+  }
+}
